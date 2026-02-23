@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage":"https://github.com/premsaiadhikari/S9_CICD1.git",
+  "homepage":"https://fe-fd.github.io/S9_CICD1/",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
